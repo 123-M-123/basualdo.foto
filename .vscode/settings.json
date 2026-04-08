@@ -1,0 +1,10 @@
+{
+  "workbench.colorTheme": "Default High Contrast Light",
+  "workbench.iconTheme": "vs-minimal",
+  "workbench.colorCustomizations": {
+    "activityBar.background": "#fffcf7",
+    "sideBar.background": "#fffcf7",
+    "titleBar.activeBackground": "#fffcf7"
+  },
+  "window.title": "BASUALDO.FOTO"
+}
